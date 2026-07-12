@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-admin-primary: #8b5cf6; /* Violet 500 */
+  --color-admin-dark-bg: #09090b;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-admin-dark-bg);
+    color: #f4f4f5; /* Zinc 100 */
+    font-family: 'Inter', sans-serif;
+  }
+}
+
+.cms-sidebar {
+  border-right: 1px solid #27272a; /* Zinc 800 */
+  background-color: #09090b;
+}
+
+.cms-card {
+  background-color: #18181b; /* Zinc 900 */
+  border: 1px solid #27272a;
+}

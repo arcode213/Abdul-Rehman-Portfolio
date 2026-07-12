@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-brand-violet: #8b5cf6;
+  --color-brand-fuchsia: #d946ef;
+  --color-dark-base: #0a0a0a;
+  --color-dark-surface: #171717;
+  --color-premium-silver: #e5e5e5;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-dark-base);
+    color: var(--color-premium-silver);
+    font-family: var(--font-inter), sans-serif;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-outfit), sans-serif;
+  }
+
+  code, pre {
+    font-family: var(--font-fira-code), monospace;
+  }
+}
+
+/* Runtime theme defaults — overridden by inline vars on <html> from the CMS
+   themeConfig (see app/layout.tsx). */
+:root {
+  --brand-primary: #8b5cf6;
+  --brand-primary-rgb: 139, 92, 246;
+  --glass-blur: 20px;
+  --glass-opacity: 0.7;
+  --glass-saturate: 180%;
+}
+
+/* Premium Panel styling with depth and subtle ambient glow.
+   Blur/opacity are driven by themeConfig.glassmorphicIntensity; the hover
+   accent is driven by themeConfig.primaryColor. */
+.premium-panel {
+  background: rgba(23, 23, 23, var(--glass-opacity));
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate));
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  box-shadow:
+    0 4px 24px -4px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  border-radius: 1.5rem;
+}
+
+.premium-panel:hover {
+  border-color: rgba(var(--brand-primary-rgb), 0.3);
+  box-shadow:
+    0 20px 40px -10px rgba(0, 0, 0, 0.7),
+    0 0 40px -10px rgba(var(--brand-primary-rgb), 0.15),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+/* Brand-accent helpers bound to the runtime primary color. */
+.text-brand { color: var(--brand-primary); }
+.bg-brand { background-color: var(--brand-primary); }
+.border-brand { border-color: var(--brand-primary); }
+
+/* Custom Scrollbar for premium visual flow */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
