@@ -15,11 +15,17 @@ const hashTokenString = (token: string): string => {
   return crypto.createHash('sha256').update(token).digest('hex');
 };
 
-// Set refresh token cookie options
+// Set refresh token cookie options.
+// In production the admin panel and API are served from different origins
+// (separate Vercel domains), so the refresh cookie must be SameSite=None to be
+// sent on cross-site requests — which browsers only allow when Secure is also
+// set. Locally everything is same-site on localhost, so keep the stricter
+// SameSite=Strict (and Secure off, since dev is plain http).
+const isProd = process.env.NODE_ENV === 'production';
 const cookieOptions = {
   httpOnly: true,
-  secure: process.env.NODE_ENV === 'production',
-  sameSite: 'strict' as const,
+  secure: isProd,
+  sameSite: (isProd ? 'none' : 'strict') as 'none' | 'strict',
   maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days
 };
 

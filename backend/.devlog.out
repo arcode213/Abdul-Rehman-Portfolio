@@ -1,0 +1,288 @@
+
+> backend@1.0.0 dev
+> ts-node-dev --respawn --transpile-only src/server.ts
+
+[INFO] 16:02:43 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.9.3)
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+=================================================
+   Dev Portfolio CMS Backend running on Port 5000
+   Active Mode: [development]
+=================================================
+[0mGET /api/v1/health [32m200[0m 4.936 ms - 98[0m
+[0mPOST /api/v1/auth/login [32m200[0m 934.009 ms - 313[0m
+[0mPOST /api/v1/media/signature [32m200[0m 651.081 ms - 166[0m
+[0mPOST /api/v1/aut[INFO] 16:17:51 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\models\Settings.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+[ERROR] 16:18:06 Error: listen EADDRINUSE: address already in use :::5000
+[INFO] 16:18:07 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\models\Settings.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+[ERROR] 16:18:20 Error: listen EADDRINUSE: address already in use :::5000
+[INFO] 16:18:26 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\controllers\settingsController.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+[ERROR] 16:18:39 Error: listen EADDRINUSE: address already in use :::5000
+[INFO] 01:03:16 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\controllers\authController.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+[ERROR] 01:03:34 Error: listen EADDRINUSE: address already in use :::5000
+V lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+=================================================
+   Dev Portfolio CMS Backend running on Port 5000
+   Active Mode: [development]
+=================================================
+[0mGET /api/v1/projects [32m200[0m 1227.572 ms - 26[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 333.205 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 310.508 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 128.438 ms - -[0m
+[0mGET /api/v1/projects [32m200[0m 646.591 ms - 43[0m
+[0mGET /api/v1/settings [32m200[0m 505.155 ms - 848[0m
+[0mGET /api/v1/testimonials [32m200[0m 492.901 ms - 43[0m
+[0mGET /api/v1/skills [32m200[0m 499.543 ms - 466[0m
+[0mGET /api/v1/experiences [32m200[0m 711.894 ms - 43[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 1202.554 ms - 26[0m
+[0mGET /api/v1/projects [32m200[0m 684.568 ms - 43[0m
+[0mGET /api/v1/projects/categories [36m304[0m 2102.270 ms - -[0m
+[0mPOST /api/v1/media/signature [32m200[0m 383.122 ms - 165[0m
+[0mPOST /api/v1/media [32m201[0m 717.005 ms - 406[0m
+[0mPOST /api/v1/projects [32m201[0m 2592.010 ms - 7406[0m
+[0mGET /api/v1/projects [32m200[0m 1038.997 ms - 7382[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 822.207 ms - 7382[0m
+[0mGET /api/v1/projects/slug/carebridge-healthcare-referral-settlement-platform [32m200[0m 1359.394 ms - 7380[0m
+[0mGET /api/v1/projects/categories [36m304[0m 925.535 ms - -[0m
+[0mPUT /api/v1/projects/6a53[INFO] 01:03:16 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\controllers\authController.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+[ERROR] 01:03:34 Error: listen EADDRINUSE: address already in use :::5000
+/api/v1/projects?featured=true [32m200[0m 3491.521 ms - 6998[0m
+[0mGET /api/v1/projects [32m200[0m 666.536 ms - 7015[0m
+[0mGET /api/v1/projects/categories [36m304[0m 2213.861 ms - -[0m
+[0mGET /api/v1/skills [36m304[0m 175.870 ms - -[0m
+[0mGET /api/v1/experiences [32m200[0m 179.910 ms - 43[0m
+[0mGET /api/v1/experiences [36m304[0m 2073.147 ms - -[0m
+✅ MongoDB connected successfully to Atlas.
+[0mPOST /api/v1/auth/refresh [32m200[0m 1883.148 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 1901.069 ms - 229[0m
+[0mGET /api/v1/a[INFO] 01:03:16 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\controllers\authController.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+=================================================
+   Dev Portfolio CMS Backend running on Port 5000
+   Active Mode: [development]
+=================================================
+[0mGET /api/v1/health [32m200[0m 5.853 ms - 99[0m
+[0mGET /api/v1/blogs [32m200[0m 717.297 ms - 7118[0m
+[32m200[0m 1535.691 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 125.430 ms - -[0m
+[0mGET /api/v1/projects [36m304[0m 452.372 ms - -[0m
+[0mGET /api/v1/projects/categories [36m304[0m 185.726 ms - -[0m
+[0mPOST /api/v1/projects/categories [32m201[0m 1200.020 ms - 194[0m
+[0mGET /api/v1/projects/categories [32m200[0m 712.819 ms - 196[0m
+[0mPOST /api/v1/projects/categories [32m201[0m 2759.122 ms - 200[0m
+[0mGET /api/v1/projects/categories [32m200[0m 1252.265 ms - 373[0m
+[0mPOST /api/v1/media/signature [32m200[0m 230.477 ms - 165[0m
+[0mPOST /api/v1/media [32m201[0m 1266.541 ms - 390[0m
+[0mPOST /api/v1/projects [32m201[0m 2033.041 ms - 3084[0m
+[0mGET /api/v1/projects [32m200[0m 805.337 ms - 10154[0m
+[0mGET /api/v1/media [32m200[0m 2155.397 ms - 1547[0m
+[0mGET /api/v1/projects/categories [32m200[0m 660.525 ms - 390[0m
+[0mPUT /api/v1/projects/6a537cb959e32b576e5789b9 [32m200[0m 2223.810 ms - 7094[0m
+[0mGET /api/v1/projects [32m200[0m 1293.827 ms - 10252[0m
+[0mGET /api/v1/media [32m200[0m 314.169 ms - 1564[0m
+[0mPUT /api/v1/projects/6a537cb959e32b576e5789b9 [32m200[0m 3045.436 ms - 7193[0m
+[0mGET /api/v1/projects [32m200[0m 1511.931 ms - 10351[0m
+[0mGET /api/v1/projects/categories [32m200[0m 498.779 ms - 390[0m
+[0mGET /api/v1/projects [32m200[0m 719.007 ms - 10368[0m
+[0mGET /api/v1/projects/slug/carebridge-healthcare-referral-settlement-platform [32m200[0m 1522.986 ms - 7193[0m
+[0mGET /api/v1/testimonials [32m200[0m 1135.332 ms - 26[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 2101.426 ms - 7195[0m
+[0mGET /api/v1/projects/slug/roamdigi-global-esim-platform-web-android-ios [32m200[0m 2371.180 ms - 3179[0m
+[0mGET /api/v1/projects/categories [36m304[0m 917.729 ms - -[0m
+[0mPUT /api/v1/projects/6a53dc2d59e32b576e5789e2 [32m200[0m 1932.746 ms - 3056[0m
+[0mGET /api/v1/projects [32m200[0m 1410.589 ms - 10350[0m
+[0mGET /api/v1/projects/slug/roamdigi-global-esim-platform-web-android-ios [32m200[0m 1444.764 ms - 3178[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 1493.005 ms - 10350[0m
+[0mGET /api/v1/projects/categories [36m304[0m 471.371 ms - -[0m
+[0mPOST /api/v1/media/signature [33m401[0m 8.571 ms - 1393[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 348.847 ms - 229[0m
+[0mPOST /api/v1/media/signature [32m200[0m 141.737 ms - 165[0m
+[0mPOST /api/v1/media [32m201[0m 1123.269 ms - 389[0m
+[0mPOST /api/v1/projects [32m201[0m 3396.332 ms - 2906[0m
+[0mGET /api/v1/projects [32m200[0m 1211.843 ms - 13291[0m
+[0mGET /api/v1/projects/categories [36m304[0m 882.113 ms - -[0m
+[0mPOST /api/v1/projects/categories [32m201[0m 1382.221 ms - 227[0m
+[0mGET /api/v1/projects/categories [32m200[0m 1260.235 ms - 577[0m
+[0mPOST /api/v1/projects/categories [32m201[0m 1502.965 ms - 205[0m
+[0mGET /api/v1/projects/categories [32m200[0m 886.316 ms - 759[0m
+[0mGET /api/v1/skills [32m200[0m 1178.070 ms - 26[0m
+[0mPOST /api/v1/skills [32m201[0m 3604.387 ms - 237[0m
+[0mGET /api/v1/skills [32m200[0m 745.032 ms - 239[0m
+[0mPOST /api/v1/skills [32m201[0m 3808.180 ms - 257[0m
+[0mGET /api/v1/skills [32m200[0m 663.858 ms - 473[0m
+[0mPOST /api/v1/skills [32m201[0m 4949.732 ms - 255[0m
+[0mGET /api/v1/skills [32m200[0m 978.011 ms - 705[0m
+[0mGET /api/v1/skills [32m200[0m 3327.833 ms - 722[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 6706.695 ms - 13291[0m
+[0mPOST /api/v1/skills [32m201[0m 3419.546 ms - 237[0m
+[0mGET /api/v1/skills [32m200[0m 468.053 ms - 919[0m
+[0mPOST /api/v1/skills [32m201[0m 1953.535 ms - 244[0m
+[0mGET /api/v1/skills [32m200[0m 1600.486 ms - 1140[0m
+[0mPOST /api/v1/skills [32m201[0m 1980.080 ms - 240[0m
+[0mGET /api/v1/skills [32m200[0m 771.496 ms - 1357[0m
+[0mGET /api/v1/skills [32m200[0m 581.055 ms - 1374[0m
+[0mPOST /api/v1/skills [32m201[0m 5467.101 ms - 251[0m
+[0mGET /api/v1/skills [32m200[0m 477.976 ms - 1585[0m
+[0mGET /api/v1/skills [32m200[0m 831.740 ms - 1602[0m
+[0mPOST /api/v1/skills [32m201[0m 4651.054 ms - 254[0m
+[0mGET /api/v1/skills [32m200[0m 510.889 ms - 1816[0m
+[0mPOST /api/v1/skills [32m201[0m 3503.091 ms - 238[0m
+[0mGET /api/v1/skills [32m200[0m 697.212 ms - 2031[0m
+[0mGET /api/v1/skills [32m200[0m 249.522 ms - 2048[0m
+[0mPOST /api/v1/skills [32m201[0m 2065.873 ms - 241[0m
+[0mGET /api/v1/skills [32m200[0m 800.025 ms - 2249[0m
+[0mPOST /api/v1/skills [32m201[0m 2568.881 ms - 244[0m
+[0mGET /api/v1/skills [32m200[0m 764.655 ms - 2470[0m
+[0mPOST /api/v1/skills [32m201[0m 1663.899 ms - 235[0m
+[0mGET /api/v1/skills [32m200[0m 909.873 ms - 2682[0m
+[0mPOST /api/v1/skills [32m201[0m 2108.190 ms - 252[0m
+[0mGET /api/v1/skills [32m200[0m 792.434 ms - 2911[0m
+[0mPOST /api/v1/skills [33m401[0m 3.439 ms - 1393[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 1575.136 ms - 229[0m
+[0mPOST /api/v1/skills [32m201[0m 2474.448 ms - 266[0m
+[0mGET /api/v1/skills [32m200[0m 467.245 ms - 3154[0m
+[0mPOST /api/v1/skills [32m201[0m 2734.278 ms - 261[0m
+[0mGET /api/v1/skills [32m200[0m 927.422 ms - 3392[0m
+[0mPOST /api/v1/skills [32m201[0m 2648.940 ms - 269[0m
+[0mGET /api/v1/skills [32m200[0m 1289.858 ms - 3638[0m
+[0mPOST /api/v1/skills [32m201[0m 3194.222 ms - 257[0m
+[0mGET /api/v1/skills [32m200[0m 862.577 ms - 3872[0m
+[0mPOST /api/v1/skills [32m201[0m 5173.040 ms - 265[0m
+[0mGET /api/v1/skills [32m200[0m 754.362 ms - 4114[0m
+[0mPOST /api/v1/skills [32m201[0m 2501.771 ms - 239[0m
+[0mGET /api/v1/skills [32m200[0m 707.903 ms - 4330[0m
+[0mGET /api/v1/skills [32m200[0m 603.836 ms - 4347[0m
+[0mGET /api/v1/experiences [36m304[0m 880.944 ms - -[0m
+[0mPOST /api/v1/experiences [32m201[0m 6052.593 ms - 948[0m
+[0mGET /api/v1/experiences [32m200[0m 512.312 ms - 950[0m
+[0mPOST /api/v1/experiences [32m201[0m 21297.026 ms - 734[0m
+[0mGET /api/v1/experiences [32m200[0m 1548.287 ms - 1661[0m
+[0mGET /api/v1/experiences [32m200[0m 1041.631 ms - 1661[0m
+✅ MongoDB connected successfully to Atlas.
+[0mPOST /api/v1/experiences [32m201[0m 3517.651 ms - 689[0m
+[0mGET /api/v1/experiences [32m200[0m 622.310 ms - 2327[0m
+[0mPOST /api/v1/experiences [32m201[0m 2140.186 ms - 659[0m
+[0mGET /api/v1/experiences [32m200[0m 835.329 ms - 2963[0m
+[0mPOST /api/v1/experiences [32m201[0m 1812.493 ms - 728[0m
+[0mGET /api/v1/experiences [32m200[0m 625.290 ms - 3668[0m
+[0mGET /api/v1/testimonials/all [32m200[0m 664.596 ms - 26[0m
+[0mGET /api/v1/experiences [32m200[0m 630.445 ms - 3685[0m
+═══════════════════════════════════════════════
+📧 EMAIL (Console Fallback — SMTP not configured)
+   To: your_gmail_address@gmail.com
+   Subject: [Portfolio] New message from Ahmed: Testing
+   Body: New message from Ahmed (2143rehman@gmail.com): Testing
+
+testing fom test
+...
+═══════════════════════════════════════════════
+[0mPOST /api/v1/messages [32m201[0m 2357.706 ms - 156[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 1065.694 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [33m401[0m 3481.973 ms - 358[0m
+[0mPOST /api/v1/auth/login [32m200[0m 613.615 ms - 313[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 300.117 ms - -[0m
+[0mGET /api/v1/messages [32m200[0m 441.958 ms - 350[0m
+[0mGET /api/v1/skills [32m200[0m 1841.206 ms - 4347[0m
+[0mGET /api/v1/projects [32m200[0m 2021.982 ms - 13308[0m
+[0mPUT /api/v1/messages/6a53e46e59e32b576e578a81/read [32m200[0m 270.041 ms - 347[0m
+[0mGET /api/v1/messages [32m200[0m 249.299 ms - 349[0m
+[0mDELETE /api/v1/messages/6a53e46e59e32b576e578a81 [32m200[0m 539.093 ms - 57[0m
+[0mGET /api/v1/messages [32m200[0m 529.911 ms - 26[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 233.923 ms - -[0m
+[0mPOST /api/v1/media/signature [32m200[0m 243.342 ms - 162[0m
+[0mPOST /api/v1/media [32m201[0m 749.324 ms - 409[0m
+[0mPOST /api/v1/blogs [32m201[0m 2438.350 ms - 7099[0m
+[0mGET /api/v1/blogs?status=all [32m200[0m 143.953 ms - 7101[0m
+[0mGET /api/v1/blogs [32m200[0m 1038.851 ms - 7101[0m
+[0mGET /api/v1/blogs [32m200[0m 162.916 ms - 7118[0m
+[0mGET /api/v1/blogs [32m200[0m 775.863 ms - 7101[0m
+[0mGET /api/v1/blogs [32m200[0m 2139.704 ms - 7118[0m
+[0mGET /api/v1/experiences [32m200[0m 688.797 ms - 3685[0m
+[0mGET /api/v1/testimonials [32m200[0m 699.204 ms - 43[0m
+[0mGET /api/v1/skills [32m200[0m 744.129 ms - 4347[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 810.434 ms - 13308[0m
+[0mGET /api/v1/settings [32m200[0m 1498.433 ms - 1283[0m
+[0mGET /api/v1/blogs [32m200[0m 4573.209 ms - 7118[0m
+[0mGET /api/v1/skills [32m200[0m 240.832 ms - 4347[0m
+[0mGET /api/v1/projects [32m200[0m 493.191 ms - 13308[0m
+[0mGET /api/v1/settings [32m200[0m 186.031 ms - 1300[0m
+[0mGET /api/v1/blogs [32m200[0m 1654.171 ms - 7118[0m
+[0mGET /api/v1/blogs [32m200[0m 279.995 ms - 7118[0m
+[0mGET /api/v1/messages [33m401[0m 34.355 ms - 1393[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 5486.869 ms - -[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 7183.424 ms - 229[0m
+[0mGET /api/v1/skills [36m304[0m 7809.799 ms - -[0m
+[0mGET /api/v1/messages [36m304[0m 755.018 ms - -[0m
+[0mGET /api/v1/projects [36m304[0m 8370.211 ms - -[0m
+[0mGET /api/v1/blogs/slug/building-autonomous-ai-agents-with-deepagent-from-llms-to-real-world-ai-assistants [32m200[0m 27634.428 ms - 7099[0m
+[0mGET /api/v1/settings [32m200[0m 888.082 ms - 1300[0m
+[0mPOST /api/v1/media/signature [32m200[0m 3042.497 ms - 163[0m
+[0mPOST /api/v1/media [32m201[0m 730.195 ms - 384[0m
+[0mPUT /api/v1/settings [32m200[0m 1172.882 ms - 1462[0m
+[0mGET /api/v1/settings [32m200[0m 597.106 ms - 1462[0m
+[0mGET /api/v1/settings [32m200[0m 2913.042 ms - 1479[0m
+[0mGET /api/v1/settings [32m200[0m 711.499 ms - 1479[0m
+[0mGET /api/v1/testimonials [32m200[0m 705.464 ms - 43[0m
+[0mGET /api/v1/experiences [32m200[0m 902.338 ms - 3685[0m
+[0mGET /api/v1/skills [32m200[0m 945.609 ms - 4347[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 970.132 ms - 13308[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 3306.356 ms - -[0m
+[0mGET /api/v1/messages [36m304[0m 3286.485 ms - -[0m
+[0mGET /api/v1/skills [36m304[0m 13117.972 ms - -[0m
+[0mGET /api/v1/projects [36m304[0m 13666.375 ms - -[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 6778.781 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 6772.991 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 678.865 ms - -[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 2620.971 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 2630.732 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 481.327 ms - -[0m
+[0mGET /api/v1/skills [36m304[0m 5039.221 ms - -[0m
+[0mGET /api/v1/projects [36m304[0m 6030.529 ms - -[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 7211.571 ms - -[0m
+[0mGET /api/v1/messages [36m304[0m 11782.098 ms - -[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 4666.635 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 4664.719 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 1235.517 ms - -[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 370.511 ms - -[0m
+[0mGET /api/v1/messages [36m304[0m 3012.683 ms - -[0m
+[0mGET /api/v1/skills [36m304[0m 2898.646 ms - -[0m
+[0mGET /api/v1/projects [36m304[0m 3995.265 ms - -[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 4784.629 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 4781.555 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 344.061 ms - -[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 2379.126 ms - -[0m
+[0mGET /api/v1/messages [36m304[0m 23956.688 ms - -[0m
+[0mGET /api/v1/skills [36m304[0m 32530.312 ms - -[0m
+[0mGET /api/v1/projects [36m304[0m 33458.165 ms - -[0m
+[0mGET /api/v1/blogs/slug/building-autonomous-ai-agents-with-deepagent-from-llms-to-real-world-ai-assistants [32m200[0m 1273.453 ms - 7116[0m
+[0mGET /api/v1/settings [32m200[0m 750.342 ms - 1479[0m
+[0mGET /api/v1/skills [32m200[0m 779.899 ms - 4347[0m
+[0mGET /api/v1/experiences [32m200[0m 791.014 ms - 3685[0m
+[0mGET /api/v1/projects?featured=true [32m200[0m 2057.659 ms - 13291[0m
+[0mGET /api/v1/testimonials [32m200[0m 4787.218 ms - 26[0m
+[0mGET /api/v1/blogs [32m200[0m 20081.627 ms - 7101[0m
+[0mGET /api/v1/blogs/slug/building-autonomous-ai-agents-with-deepagent-from-llms-to-real-world-ai-assistants [32m200[0m 542.779 ms - 7116[0m
+[0mGET /api/v1/blogs [32m200[0m 2010.490 ms - 7118[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 270.667 ms - 229[0m
+[0mPOST /api/v1/auth/refresh [32m200[0m 276.910 ms - 229[0m
+[0mGET /api/v1/auth/me [36m304[0m 139.298 ms - -[0m
+[0mGET /api/v1/blogs?status=all [36m304[0m 237.763 ms - -[0m
+[0mGET /api/v1/messages [36m304[0m 238.738 ms - -[0m
+[0mGET /api/v1/skills [36m304[0m 421.188 ms - -[0m
+[0mGET /api/v1/projects [32m200[0m 1277.326 ms - 13291[0m
+[INFO] 01:03:16 Restarting: E:\Projects\AbdulRehmanQureshi.Dev Portfolio\backend\src\controllers\authController.ts has been modified
+🌐 Pinned DNS resolvers for Atlas SRV lookup: 8.8.8.8, 1.1.1.1
+✅ MongoDB connected successfully to Atlas.
+[ERROR] 01:03:34 Error: listen EADDRINUSE: address already in use :::5000

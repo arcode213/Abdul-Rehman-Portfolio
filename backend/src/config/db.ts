@@ -11,6 +11,10 @@ import dns from 'node:dns';
  */
 const pinDnsForSrv = (mongoURI: string): void => {
   if (!mongoURI.startsWith('mongodb+srv://')) return;
+  // On Vercel (AWS Lambda) the platform's own resolver handles Atlas SRV records
+  // correctly; forcing external public DNS there can slow or break lookups. Only
+  // pin DNS in local/self-hosted environments where the c-ares issue appears.
+  if (process.env.VERCEL) return;
   const servers = (process.env.DNS_SERVERS || '8.8.8.8,1.1.1.1')
     .split(',')
     .map((s) => s.trim())
